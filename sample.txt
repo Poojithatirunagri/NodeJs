@@ -11,3 +11,15 @@
 -git add .
 -git commit -m "message"
 -git push (or) git push origin main
+
+
+steps to create feature branch :
+-feature should be created from main branch.
+-checkout to main branch from feature branch command
+  -git checkout main
+-update main branch
+  -git pull
+-create feature branch creation
+  *-git checkout -b branch-name(feature/demo)
+-write modifications in code in feature branch.
+push the code to github using above push commands.
