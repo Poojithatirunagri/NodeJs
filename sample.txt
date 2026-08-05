@@ -1,1 +1,13 @@
-Changing fs module
+- create a repositiory in github and copy the link.
+-open bash and clone the repositiory in local folder using command
+  -git clone link.
+-go to that folder using command
+  -cd folder name
+-open the folder in vs code using command
+  -code .
+
+*Push code in github using commands
+-git status
+-git add .
+-git commit -m "message"
+-git push (or) git push origin main
