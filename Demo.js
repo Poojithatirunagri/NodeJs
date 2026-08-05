@@ -21,21 +21,21 @@ const express = require('express');
 // console.log(os.freemem());
 
 
-// fs.writeFile('./sample.txt','Changing fs module', (err) =>{
-//   if(err){
-//     console.log('Error occured');
-//     return
-//   }
-//   console.log('File created successfully');
-// })
+fs.writeFile('./sample.txt','Changing fs module', (err) =>{
+  if(err){
+    console.log('Error occured');
+    return
+  }
+  console.log('File created successfully');
+})
 
-// fs.readFile('./sample.txt','utf8',(err, data)=>{
-//   if(err){
-//     console.log("Error occurred");
-//     return
-//   }
-//   console.log('Data in file: ',data);
-// })
+fs.readFile('./sample.txt','utf8',(err, data)=>{
+  if(err){
+    console.log("Error occurred");
+    return
+  }
+  console.log('Data in file: ',data);
+})
 
 
 const app = express();
