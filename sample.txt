@@ -21,5 +21,11 @@ steps to create feature branch :
   -git pull
 -create feature branch creation
   *-git checkout -b branch-name(feature/demo)
+
+
+
 -write modifications in code in feature branch.
-push the code to github using above push commands.
+push the code to github using above commands.
+-git branch(to find branch)
+-git fetch origin(to get all updated branches from remote to local )
+-git merge origin/main(to merge remote branches coming from remote to merge it main branch)
