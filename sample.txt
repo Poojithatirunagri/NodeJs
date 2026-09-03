@@ -6,11 +6,6 @@
 -open the folder in vs code using command
   -code .
 
-*Push code in github using commands
--git status
--git add .
--git commit -m "message"
--git push (or) git push origin main
 
 
 steps to create feature branch :
@@ -21,5 +16,16 @@ steps to create feature branch :
   -git pull
 -create feature branch creation
   *-git checkout -b branch-name(feature/demo)
+
+
+
 -write modifications in code in feature branch.
-push the code to github using above push commands.
+
+push the code to github using above commands.
+-git branch(to find branch)
+-git fetch origin(to get all updated branches from remote to local )
+-git merge origin/main(to merge remote branches coming from remote to merge it main branch)
+-git status
+-git add .
+-git commit -m "message"
+-git push (or) git push origin main
